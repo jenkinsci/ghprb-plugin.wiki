@@ -8,5 +8,6 @@ Transitioning in new maintainers, here are the steps we need:
 Unordered list of areas to improve.
 * Documentation (e.g., a page on "Common questions or issues") -- that is good practice but can also make it easier to quickly respond issues logged by users
 * Jenkinsfile improvements
+* The plugin itself is built on older Cloudbees infrastructure. To upgrade it, we'd need to create a Jenkinsfile for the repo itself, and log in a ticket with the Cloudbees infrastructure team to switch to the new, faster infrastructure.
 * Adding tests to the job DSL (recent upgrades for Jenkins 2 compatibility mean we can adopt the test patterns laid out on the jenkins-job-dsl plugin)
 * ... pls add your ideas here 
