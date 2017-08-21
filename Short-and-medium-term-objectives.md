@@ -4,6 +4,7 @@ Transitioning in new maintainers, here are the steps we need:
 * Each person will need contributor access level
 * All should have logins for artifactory and the Jenkins wiki
 * One or more folks will need access for releasing new versions
+* Perhaps we can delineate responsibilities between maintainers (software, docs, release, etc).  For example, each area could have a go-to person, but other maintainers should be able to help across other areas.  This might help spread the workload and help us be more responsive to the community.
 
 Unordered list of areas to improve.
 * Documentation (e.g., a page on "Common questions or issues") -- that is good practice but can also make it easier to quickly respond issues logged by users
